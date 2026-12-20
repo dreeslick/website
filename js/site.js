@@ -28,9 +28,10 @@
   lb.className = 'lightbox';
   lb.setAttribute('role', 'dialog');
   lb.setAttribute('aria-modal', 'true');
-  lb.innerHTML = '<button class="lb-close" aria-label="Close">×</button>' +
-    '<button class="lb-prev" aria-label="Previous photo">‹</button>' +
-    '<img alt=""><button class="lb-next" aria-label="Next photo">›</button>';
+  var pt = document.documentElement.lang === 'pt-BR';
+  lb.innerHTML = '<button class="lb-close" aria-label="' + (pt ? 'Fechar' : 'Close') + '">×</button>' +
+    '<button class="lb-prev" aria-label="' + (pt ? 'Foto anterior' : 'Previous photo') + '">‹</button>' +
+    '<img alt=""><button class="lb-next" aria-label="' + (pt ? 'Próxima foto' : 'Next photo') + '">›</button>';
   document.body.appendChild(lb);
   var big = lb.querySelector('img');
   var idx = 0;
