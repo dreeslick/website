@@ -172,3 +172,7 @@ em,.accent{font-family:var(--serif);font-style:italic}
 @media (max-width:640px){.ig-row{grid-template-columns:repeat(3,1fr)}}
 .pattern{background-image:radial-gradient(ellipse 5px 8px at 50% 50%,transparent 70%,var(--taupe) 72%,var(--taupe) 88%,transparent 90%);background-size:34px 40px;opacity:.5;height:60px}
 @media (max-width:640px){.site-footer .wide{font-size:22px;letter-spacing:.25em;padding-left:.25em}.site-footer .wide-sub{letter-spacing:.4em}}
+.gift-note{margin:18px 0 22px;padding:14px 18px;border-left:2px solid var(--taupe);background:var(--ivory);font-family:var(--serif);font-size:21px;font-style:italic;line-height:1.35}
+.gift-note .label{display:block;font-style:normal;margin-bottom:6px;color:var(--olive)}
+.gift-box{margin:44px auto 0;max-width:560px;padding:34px 30px;background:#fff;border:1px solid var(--taupe)}
+.gift-box h3{font-family:var(--serif);font-weight:400;font-size:30px;margin:.2em 0 .4em}
