@@ -159,8 +159,11 @@ em,.accent{font-family:var(--serif);font-style:italic}
 .site-footer{background:var(--olive);color:var(--ivory);padding:70px 0 30px;text-align:center}
 .site-footer .wide{font-family:var(--serif);font-weight:300;font-size:30px;letter-spacing:.5em;margin:18px 0 4px;padding-left:.5em}
 .site-footer .wide-sub{font-size:9px;letter-spacing:.7em;text-transform:uppercase;padding-left:.7em}
-.foot-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin:34px 0 22px}
-.foot-nav a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;font-weight:400}
+.foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;max-width:820px;margin:44px auto 10px;text-align:center}
+.foot-cols a{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;font-weight:400;margin:0 0 12px}
+.foot-cols a[href^=mailto]{text-transform:none;letter-spacing:.06em;font-size:13px}
+.foot-head{font-family:var(--serif);font-style:italic;font-size:22px;margin:0 0 16px;opacity:.9}
+@media (max-width:640px){.foot-cols{grid-template-columns:1fr;gap:26px}}
 .site-footer small{display:block;opacity:.7;font-size:12px;margin-top:22px}
 .ig-row{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:40px}
 .ig-row img{aspect-ratio:1;object-fit:cover;width:100%}
