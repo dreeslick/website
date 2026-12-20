@@ -48,7 +48,7 @@ em,.accent{font-family:var(--serif);font-style:italic}
 .nav{display:flex;gap:26px;align-items:center}
 .nav a{font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;font-weight:400}
 .nav a[aria-current=page]{border-bottom:1px solid var(--ink)}
-.nav .pt{border:1px solid var(--taupe);padding:4px 8px;letter-spacing:.12em}
+.nav .lang{white-space:nowrap}.nav .lang a{opacity:.6}.nav .lang a[aria-current]{opacity:1;border-bottom:1px solid currentColor}.nav .lang i{font-style:normal;opacity:.5;margin:0 6px}
 .nav .btn{padding:11px 20px}
 .menu-toggle{display:none;background:none;border:0;font:inherit;font-size:12px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;color:var(--ink)}
 @media (max-width:960px){
