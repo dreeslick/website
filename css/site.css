@@ -58,13 +58,13 @@ em,.accent{font-family:var(--serif);font-style:italic}
   .logo .name{font-size:21px}
 }
 
-/* hero */
-.hero{display:grid;grid-template-columns:1fr auto}
+/* hero: photo width is spelled out (not "auto") because Safari sizes an auto column from the full-size image */
+.hero{--hw:min(max(calc((100vh - 86px)*.8),416px),50vw);display:grid;grid-template-columns:minmax(0,1fr) var(--hw)}
 .hero-text{display:flex;flex-direction:column;justify-content:center;padding:64px 7vw}
 .hero-text h1{margin-bottom:.35em}
-.hero-photo{background:var(--ink);overflow:hidden;aspect-ratio:4/5;height:min(max(calc(100vh - 86px),520px),62.5vw)}
-.hero-photo img{width:100%;height:100%;object-fit:cover}
-@media (max-width:860px){.hero{grid-template-columns:1fr}.hero-photo{width:100%;height:auto;max-height:80vh;order:-1}}
+.hero-photo{background:var(--ink);overflow:hidden;width:var(--hw);height:calc(var(--hw)*1.25)}
+.hero-photo img{display:block;width:100%;height:100%;object-fit:cover}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.hero-photo{width:100%;height:min(125vw,80vh);order:-1}}
 
 .page-hero{padding:88px 0 56px;text-align:center}
 .page-hero p{max-width:640px;margin:0 auto 1.4em}
