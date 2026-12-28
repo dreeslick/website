@@ -176,3 +176,19 @@ em,.accent{font-family:var(--serif);font-style:italic}
 .gift-note .label{display:block;font-style:normal;margin-bottom:6px;color:var(--olive)}
 .gift-box{margin:44px auto 0;max-width:560px;padding:34px 30px;background:#fff;border:1px solid var(--taupe)}
 .gift-box h3{font-family:var(--serif);font-weight:400;font-size:30px;margin:.2em 0 .4em}
+
+/* fun facts */
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;text-align:center;margin-top:44px}
+.fact .ring{width:120px;height:154px;border:1px solid var(--taupe);border-radius:50%;margin:0 auto 24px;padding:7px}
+.fact .ring span{display:flex;align-items:center;justify-content:center;height:100%;border-radius:50%;background:var(--ivory)}
+.fact svg{width:50px;height:50px;fill:none;stroke:var(--olive);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.fact h3{font-style:italic;font-size:28px}
+.fact p{max-width:300px;margin:0 auto}
+@media (max-width:760px){.facts{grid-template-columns:1fr}}
+
+/* growing-up row */
+.grow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.grow figure{margin:0}
+.grow img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.grow figcaption{font-family:var(--serif);font-style:italic;font-size:22px;margin-top:12px}
+@media (max-width:760px){.grow{gap:8px}.grow figcaption{font-size:18px}}
